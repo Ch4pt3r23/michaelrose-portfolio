@@ -514,7 +514,7 @@ const HTML = `<!DOCTYPE html>
           from City University, London.
         </p>
         <p style="color:var(--muted); line-height:1.75; margin-top:1rem;" class="fade-up">
-          I'm autistic and have ADHD — lived experience that shapes how I teach, mentor and
+          I may be on the autism spectrum and have ADHD — lived experience that shapes how I teach, mentor and
           advocate. I'm particularly drawn to roles in education, mentoring and counselling support
           where I can help young people and adults navigate challenge, build resilience, and find
           their own path.
