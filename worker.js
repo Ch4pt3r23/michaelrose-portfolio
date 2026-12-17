@@ -75,6 +75,11 @@ const HTML = `<!doctype html>
          border: 1px solid var(--rule); border-radius: 14px; box-shadow: var(--shadow); padding: 1.6rem 1.8rem; }
   .cta p { margin: 0 auto; max-width: 34rem; }
 
+  .lead { font-size: 1.15rem; color: var(--accent); }
+  .more { display: inline-block; margin-top: .5rem; font: 600 .82rem system-ui, sans-serif; text-decoration: none; }
+  .more:hover { text-decoration: underline; }
+  .job { padding-bottom: .9rem; }
+
   footer { max-width: 48rem; margin: 0 auto; padding: 0 16px 2.5rem; color: var(--muted);
            font: .8rem system-ui, sans-serif; text-align: center; }
 </style>
@@ -82,10 +87,10 @@ const HTML = `<!doctype html>
 <body>
 
 <nav>
-  <a href="/cv">CV</a>
-  <a href="#experience">Experience</a>
   <a href="#about">About</a>
+  <a href="#highlights">Highlights</a>
   <a href="#contact">Contact</a>
+  <a href="/cv">My CV</a>
 </nav>
 
 <main>
@@ -95,116 +100,47 @@ const HTML = `<!doctype html>
   <div>
     <span class="status">Open to education, mentoring and counselling-support roles</span>
     <h1>Michael Rose</h1>
-    <p class="tag">Educator (QTS &amp; PGCE) &amp; counsellor-in-training</p>
+    <p class="tag">Teacher, mentor and counsellor-in-training</p>
     <p class="contact">Barry, Vale of Glamorgan &middot; <a href="mailto:hello@michaelrose.uk">hello@michaelrose.uk</a> &middot; <a href="https://linkedin.com/in/michaelroseagain">LinkedIn</a></p>
-    <a class="btn solid" href="/cv">Read my CV</a><a class="btn" href="#contact">Get in touch</a>
+    <a class="btn solid" href="#contact">Get in touch</a><a class="btn" href="/cv">My CV</a>
   </div>
 </header>
 
-<h2>Profile</h2>
-<div class="panel">
-  <p>Qualified primary teacher (PGCE, QTS) with over ten years in mainstream, alternative-provision and home-education settings, including SEN, ALN and SEMH support. Currently studying the Level 3 Certificate in Counselling Studies at Cardiff and Vale College, where I was named Learner of the Year and now serve as Class Representative.</p>
-</div>
-
-<h2>Counselling training</h2>
-<div class="job">
-  <h3>Level 3 Certificate in Counselling Studies, Cardiff and Vale College</h3>
-  <span class="when">2025 &ndash; present (in progress)</span>
-  <ul>
-    <li>Learner of the Year (L2), Cardiff and Vale College</li>
-    <li>Class Representative (L3)</li>
-    <li>Person-centred theory, core conditions, ethics (BACP framework), reflective practice, skills triads</li>
-  </ul>
-</div>
-
-<h2 id="experience">Teaching and facilitation</h2>
-<div class="job">
-  <h3>KS2 Teacher (Year 3/4), Lower KS2 Lead, Computing, Science and RE coordinator</h3>
-  <span class="when">Baltonsborough Primary School, Glastonbury &middot; Sept 2022 &ndash; Jul 2023</span>
-</div>
-<div class="job">
-  <h3>KS2 Class Teacher (fixed term)</h3>
-  <span class="when">St Michael's Junior School, Bath &middot; Apr &ndash; Sept 2022</span>
-</div>
-<div class="job">
-  <h3>Director and Lead Facilitator</h3>
-  <span class="when">Phoenix Education Project, Frome &middot; Jun 2018 &ndash; Apr 2022</span>
-  <p>Founded and led a home-education project for 18 KS2 and KS3 students with ALN and SEMH needs: bespoke curricula, planning, delivery, assessment and parent liaison, in a safe and nurturing setting for young people who couldn't access mainstream school.</p>
-</div>
-<div class="job">
-  <h3>KS2/3 Teacher, Primary Curriculum and IT Coordinator</h3>
-  <span class="when">The Tor School (PRU), Glastonbury &middot; Sept 2018 &ndash; Sept 2019</span>
-  <p>Teaching young people excluded from mainstream school, rebuilding confidence, trust and a love of learning alongside academic progress.</p>
-</div>
-<div class="job">
-  <h3>Primary Teacher, Maths and Science Subject Leader</h3>
-  <span class="when">Mendip Inclusion Project School &middot; Sept 2017 &ndash; Jul 2018</span>
-</div>
-<div class="job">
-  <h3>Supply teacher, KS2</h3>
-  <span class="when">Various schools via agency &middot; Sept 2016 &ndash; Jul 2017</span>
-</div>
-<div class="job">
-  <h3>Class Teacher (Year 3/4), IT and DT Subject Leader</h3>
-  <span class="when">Chilmark and Fonthill Bishop CofE Primary &middot; Sept 2013 &ndash; Jul 2016</span>
-</div>
-<div class="job">
-  <h3>Group facilitator and Local Group Coordinator</h3>
-  <span class="when">JourneymanUK (voluntary) &middot; 2018 &ndash; 2024</span>
-  <p>Founded and ran men's mentoring groups in Glastonbury and Frome, including 1:1 and group support.</p>
-</div>
-<div class="job">
-  <h3>Meditation teacher and Education Programme Coordinator</h3>
-  <span class="when">Brighton Buddhist Centre &middot; 2003 &ndash; 2010</span>
-  <p>Taught meditation and designed and ran retreats and courses for adult groups.</p>
-</div>
-
-<h2>Other work</h2>
-<div class="job">
-  <h3>Field Researcher</h3>
-  <span class="when">National Centre for Social Research &middot; July 2026 &ndash; present</span>
-</div>
-<div class="job">
-  <h3>Freelance Writer, Editor and Content Strategist</h3>
-  <span class="when">Michael Rose Again Ltd &middot; 2003 &ndash; present</span>
-  <p>Earlier career as a web editor and content strategist (AOL/Netscape, British Medical Journal, Study Group).</p>
-</div>
-
-<div class="cols">
-  <section>
-    <h2>Education</h2>
-    <ul>
-      <li>Level 3 Certificate in Counselling Studies, CAVC (in progress)</li>
-      <li>Understanding Autism and Autistic Spectrum Disorder (Level 1), Adult Learning Wales, 2026</li>
-      <li>FA Primary Teachers' Award, 2014</li>
-      <li>Qualified Teacher Status (QTS), 2013</li>
-      <li>PGCE Primary (5&ndash;11), University of Brighton, 2013</li>
-      <li>BA (Hons) Journalism and Philosophy, 2:1, City University London, 1998</li>
-    </ul>
-  </section>
-  <section>
-    <h2>Skills</h2>
-    <ul>
-      <li>Lesson planning, delivery and assessment</li>
-      <li>Marking and written feedback</li>
-      <li>SEN, ALN and SEMH support</li>
-      <li>Group facilitation and triad work</li>
-      <li>Reflective practice and ethical awareness</li>
-    </ul>
-  </section>
-</div>
-
 <h2 id="about">About me</h2>
 <div class="panel">
-  <p><em>I believe every learner deserves to be seen.</em></p>
-  <p>I teach in a person-centred way: clear structure, practical group work, honest feedback, and a safe, nurturing group.</p>
-  <p>I may be on the autism spectrum and have ADHD, lived experience that shapes how I teach, mentor and advocate. I'm particularly drawn to roles in education, mentoring and counselling support where I can help young people and adults navigate challenge, build resilience, and find their own path.</p>
+  <p class="lead"><em>I believe every learner deserves to be seen.</em></p>
+  <p>I'm a qualified primary teacher who has spent most of the last decade with the young people mainstream school finds hardest to hold: in pupil referral units, inclusion projects and a home-education project I set up myself. Now I'm training as a counsellor at Cardiff and Vale College, bringing the same person-centred way of working to adults as well as children.</p>
+  <p>My route here wasn't a straight line. I studied journalism and philosophy, worked as a web editor and writer, and spent years teaching meditation and running retreats at the Brighton Buddhist Centre. Each of those still shapes how I listen, explain and hold a group.</p>
+  <p>I may be on the autism spectrum and have ADHD, lived experience that shapes how I teach, mentor and advocate.</p>
+</div>
+
+<h2 id="highlights">Highlights</h2>
+
+<div class="job">
+  <h3>Founding the Phoenix Education Project</h3>
+  <span class="when">Frome &middot; 2018 &ndash; 2022</span>
+  <p>I founded and led a home-education project for 18 KS2 and KS3 students with ALN and SEMH needs, young people who couldn't access mainstream school. I designed the curriculum, taught, assessed and worked closely with parents to build a setting where they felt safe enough to learn.</p>
+  <a class="more" href="/cv#teaching-and-facilitation">My CV &rarr;</a>
+</div>
+
+<div class="job">
+  <h3>Training as a counsellor</h3>
+  <span class="when">Cardiff and Vale College &middot; 2025 &ndash; present</span>
+  <p>I'm working through the Level 3 Certificate in Counselling Studies, grounded in person-centred theory and the BACP ethical framework. I was named Learner of the Year at Level 2 and now serve as my class's representative.</p>
+  <a class="more" href="/cv#counselling-training">My CV &rarr;</a>
+</div>
+
+<div class="job">
+  <h3>Running men's mentoring groups</h3>
+  <span class="when">JourneymanUK, voluntary &middot; 2018 &ndash; 2024</span>
+  <p>As a volunteer, I founded and ran men's mentoring groups in Glastonbury and Frome, offering group and one-to-one support. It is where I learned how much can change when people are listened to properly.</p>
+  <a class="more" href="/cv#teaching-and-facilitation">My CV &rarr;</a>
 </div>
 
 <h2 id="contact">Contact</h2>
 <div class="cta">
   <p>I'm looking for roles in education, mentoring and counselling support, in Wales and beyond. If you think we might be a good fit, I'd love to hear from you.</p>
-  <a class="btn solid" href="mailto:hello@michaelrose.uk">Say hello</a><a class="btn" href="/cv">Read my CV</a>
+  <a class="btn solid" href="mailto:hello@michaelrose.uk">Say hello</a><a class="btn" href="/cv">My CV</a>
 </div>
 
 </main>
