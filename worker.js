@@ -82,6 +82,7 @@ const HTML = `<!doctype html>
 <body>
 
 <nav>
+  <a href="/cv">CV</a>
   <a href="#experience">Experience</a>
   <a href="#about">About</a>
   <a href="#contact">Contact</a>
@@ -96,7 +97,7 @@ const HTML = `<!doctype html>
     <h1>Michael Rose</h1>
     <p class="tag">Educator (QTS &amp; PGCE) &amp; counsellor-in-training</p>
     <p class="contact">Barry, Vale of Glamorgan &middot; <a href="mailto:hello@michaelrose.uk">hello@michaelrose.uk</a> &middot; <a href="https://linkedin.com/in/michaelroseagain">LinkedIn</a></p>
-    <a class="btn solid" href="#contact">Get in touch</a><a class="btn" href="#experience">See my experience</a>
+    <a class="btn solid" href="/cv">Read my CV</a><a class="btn" href="#contact">Get in touch</a>
   </div>
 </header>
 
@@ -203,7 +204,7 @@ const HTML = `<!doctype html>
 <h2 id="contact">Contact</h2>
 <div class="cta">
   <p>I'm looking for roles in education, mentoring and counselling support, in Wales and beyond. If you think we might be a good fit, I'd love to hear from you.</p>
-  <a class="btn solid" href="mailto:hello@michaelrose.uk">Say hello</a>
+  <a class="btn solid" href="mailto:hello@michaelrose.uk">Say hello</a><a class="btn" href="/cv">Read my CV</a>
 </div>
 
 </main>
