@@ -103,7 +103,7 @@ const HTML = `<!doctype html>
     <h1>Michael Rose</h1>
     <p class="tag">Teacher, mentor and counsellor-in-training</p>
     <p class="contact">Barry, Vale of Glamorgan &middot; <a href="mailto:hello@michaelrose.uk">hello@michaelrose.uk</a> &middot; <a href="https://linkedin.com/in/michaelroseagain">LinkedIn</a></p>
-    <a class="btn solid" href="#contact">Get in touch</a><a class="btn" href="/cv.pdf" download="Michael-Rose-CV.pdf"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h11l3 3v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 3v5h7V3M8 21v-7h8v7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Download CV</a>
+    <a class="btn solid" href="/contact">Get in touch</a><a class="btn" href="/cv.pdf" download="Michael-Rose-CV.pdf"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h11l3 3v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 3v5h7V3M8 21v-7h8v7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Download CV</a>
   </div>
 </header>
 
@@ -141,7 +141,7 @@ const HTML = `<!doctype html>
 <h2 id="contact">Contact</h2>
 <div class="cta">
   <p>I'm looking for roles in education, mentoring and counselling support, in Wales and beyond. If you think we might be a good fit, I'd love to hear from you.</p>
-  <a class="btn solid" href="mailto:hello@michaelrose.uk">Say hello</a><a class="btn" href="/cv.pdf" download="Michael-Rose-CV.pdf"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h11l3 3v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 3v5h7V3M8 21v-7h8v7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Download CV</a>
+  <a class="btn solid" href="/contact">Say hello</a><a class="btn" href="/cv.pdf" download="Michael-Rose-CV.pdf"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h11l3 3v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 3v5h7V3M8 21v-7h8v7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Download CV</a>
 </div>
 
 </main>
